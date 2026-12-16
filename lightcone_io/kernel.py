@@ -12,7 +12,7 @@ import scipy.interpolate as interpolate
 kernel_degree=5
 kernel_ivals=1
 kernel_gamma=1.936492
-kernel_constant=21. * np.pi / 2.
+kernel_constant=21. / np.pi / 2.
 kernel_coeffs = np.asarray([4., -15., 20., -10., 0.,  1.,
                             0.,   0.,  0.,   0., 0.,  0.], dtype=float)
 kernel_gamma_dim=(kernel_gamma * kernel_gamma * kernel_gamma)
